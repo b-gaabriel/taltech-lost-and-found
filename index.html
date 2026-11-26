@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Search for lost and found items on campus or report something you picked up.">
+        <meta name="author" content="TalTech">
+
+        <title>TalTech Lost &amp; Found</title>
+
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link href="css/bootstrap-icons.css" rel="stylesheet">
+        <link href="css/templatemo-topic-listing.css" rel="stylesheet">
+    </head>
+
+    <body id="top">
+        <main>
+            <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+                <div class="container">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse order-lg-1" id="navbarNav">
+                        <ul class="navbar-nav ms-lg-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#recently-found-items">Browse Items</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="report.html">Report an Item</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="pick.html">Pickup Location</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a class="navbar-brand taltech-logo order-lg-2" href="https://taltech.ee/" aria-label="TalTech website">
+                        <img src="images/taltech-logo-round.png" alt="TalTech">
+                    </a>
+                </div>
+            </nav>
+
+            <section class="hero-section d-flex justify-content-center align-items-center" aria-labelledby="page-title">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-10 col-xl-9 col-12 mx-auto text-center">
+                            <h1 id="page-title" class="text-white">Lost &amp; Found</h1>
+                            <p class="hero-lead">Lost something on campus?</p>
+                            <p class="hero-description">Search for a found item or report something you picked up.</p>
+
+                            <form id="item-search-form" class="search-form mt-4" role="search">
+                                <div class="row g-2 align-items-stretch">
+                                    <div class="col-12 col-lg-4">
+                                        <label class="visually-hidden" for="keyword">Search lost items</label>
+                                        <div class="search-field-wrap">
+                                            <i class="bi-search" aria-hidden="true"></i>
+                                            <input name="keyword" type="search" class="form-control" id="keyword" placeholder="Search lost items" autocomplete="off">
+                                        </div>
+                                    </div>
+                                    <div class="col-12 col-lg-3">
+                                        <label class="visually-hidden" for="location-filter">Location found</label>
+                                        <select name="location" class="form-select" id="location-filter">
+                                            <option value="">Location found</option>
+                                            <option>U01</option>
+                                            <option>U02</option>
+                                            <option>U03</option>
+                                            <option>U04</option>
+                                            <option>U05</option>
+                                            <option>U06</option>
+                                            <option>U06A</option>
+                                            <option>GEO</option>
+                                            <option>STU</option>
+                                            <option>NRG</option>
+                                            <option>LIB</option>
+                                            <option>SOC</option>
+                                            <option>SCI</option>
+                                            <option>ICT</option>
+                                            <option>ICO</option>
+                                            <option>HOS</option>
+                                            <option>CON</option>
+                                            <option>CYB</option>
+                                            <option>MEK</option>
+                                            <option>TIM</option>
+                                            <option>TEST</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12 col-lg-3">
+                                        <label class="visually-hidden" for="category-filter">Category</label>
+                                        <select name="category" class="form-select" id="category-filter">
+                                            <option value="">All categories</option>
+                                            <option>Electronics</option>
+                                            <option>Documents &amp; Cards</option>
+                                            <option>Keys</option>
+                                            <option>Clothing &amp; Accessories</option>
+                                            <option>Bags &amp; Backpacks</option>
+                                            <option>Books &amp; Study Materials</option>
+                                            <option>Bottles &amp; Containers</option>
+                                            <option>Jewellery &amp; Watches</option>
+                                            <option>Sports Equipment</option>
+                                            <option>Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12 col-lg-2">
+                                        <button class="btn custom-btn search-button w-100" type="submit">Search</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="action-section section-padding" aria-label="What would you like to do?">
+                <div class="container">
+                    <div class="row g-4">
+                        <div class="col-12 col-lg-6">
+                            <article class="custom-block bg-white shadow-lg landing-card h-100">
+                                <h2 class="h4">Found an item?</h2>
+                                <p>Help it get back to its owner.</p>
+                                <a class="btn custom-btn" href="report.html">List it here</a>
+                            </article>
+                        </div>
+                        <div class="col-12 col-lg-6">
+                            <article class="custom-block bg-white shadow-lg landing-card h-100">
+                                <h2 class="h4">Found your item?</h2>
+                                <p>Check where to pick it up.</p>
+                                <a class="btn custom-btn" href="pick.html">View pickup location</a>
+                            </article>
+                        </div>
+                    </div>
+                    <p class="pickup-reminder text-center mb-0">At pickup, staff will ask for a detail that confirms the item is yours.</p>
+                </div>
+            </section>
+
+            <section class="explore-section section-padding" id="recently-found-items" aria-labelledby="recently-found-heading">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12 text-center">
+                            <h2 class="mb-4" id="recently-found-heading">Recently Found Items</h2>
+                        </div>
+                    </div>
+                    <div class="row g-3 item-list" id="item-grid" aria-live="polite"></div>
+                    <p class="no-results-message text-center mt-4 mb-0" id="no-results-message" role="status" hidden>No items match your search.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer section-padding">
+            <div class="container">
+                <div class="row gy-4 site-footer-columns">
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <a class="footer-logo" href="https://taltech.ee/" aria-label="TalTech website">
+                            <img src="images/taltech-logo-round.png" alt="TalTech">
+                        </a>
+                        <p class="footer-brand-name">Campus Lost &amp; Found</p>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <h2 class="site-footer-title">Resources</h2>
+                        <ul class="site-footer-links">
+                            <li class="site-footer-link-item"><a href="index.html" class="site-footer-link">Home</a></li>
+                            <li class="site-footer-link-item"><a href="index.html#recently-found-items" class="site-footer-link">Browse Items</a></li>
+                            <li class="site-footer-link-item"><a href="report.html" class="site-footer-link">Report an Item</a></li>
+                            <li class="site-footer-link-item"><a href="pick.html" class="site-footer-link">Pickup Location</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <h2 class="site-footer-title">TalTech Contacts</h2>
+                        <a class="site-footer-link" href="https://taltech.ee/en/contacts">Official contact page</a>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <h2 class="site-footer-title">About this project</h2>
+                        <p class="footer-project-description">Student project by Gabriel Beț</p>
+                        <ul class="site-footer-links">
+                            <li class="site-footer-link-item"><a class="site-footer-link" href="https://www.linkedin.com/in/gabriel-beț">LinkedIn</a></li>
+                            <li class="site-footer-link-item"><a class="site-footer-link" href="mailto:gabrib@taltech.ee">gabrib@taltech.ee</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p class="footer-credit">Design by <a href="https://templatemo.com/">TemplateMo</a></p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="scripts/bootstrap.bundle.min.js"></script>
+        <script src="scripts/site-navigation.js"></script>
+        <script src="scripts/landing-page.js"></script>
+    </body>
+</html>

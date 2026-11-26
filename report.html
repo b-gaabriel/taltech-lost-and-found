@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta name="description" content="">
+        <meta name="author" content="">
+
+        <title>Report a Found Item | TalTech Lost &amp; Found</title>
+
+        <!-- CSS FILES -->        
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <link href="css/bootstrap-icons.css" rel="stylesheet">
+
+        <link href="css/templatemo-topic-listing.css" rel="stylesheet">
+<!--
+
+TemplateMo 590 topic listing
+
+https://templatemo.com/tm-590-topic-listing
+
+-->
+    </head>
+    
+    <body id="top">
+
+        <main>
+
+            <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+                <div class="container">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+    
+                    <div class="collapse navbar-collapse order-lg-1" id="navbarNav">
+                        <ul class="navbar-nav ms-lg-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html#recently-found-items">Browse Items</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="report.html">Report an Item</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="pick.html">Pickup Location</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a class="navbar-brand taltech-logo order-lg-2" href="https://taltech.ee/" aria-label="TalTech website">
+                        <img src="images/taltech-logo-round.png" alt="TalTech">
+                    </a>
+                </div>
+            </nav>
+
+
+            <header class="site-header page-banner d-flex flex-column justify-content-center align-items-center">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-12">
+                            <nav aria-label="breadcrumb">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                                    <li class="breadcrumb-item active" aria-current="page">Report a Found Item</li>
+                                </ol>
+                            </nav>
+                            <h1 class="text-white">Report a Found Item</h1>
+                            <p class="page-banner-intro">Tell us what you found and where you found it.</p>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+
+            <section class="report-section section-padding section-bg">
+                <div class="container">
+                    <div class="row g-4 align-items-start">
+                        <div class="col-12 col-lg-7 order-1">
+                            <form id="report-form" class="report-form" novalidate>
+                                <fieldset>
+                                    <legend>Item details</legend>
+                                    <div class="mb-3">
+                                        <label class="form-label" for="item-name">Item name <span aria-hidden="true">*</span></label>
+                                        <input class="form-control" type="text" id="item-name" name="itemName" placeholder="e.g. Headphones" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label" for="item-category">Category <span aria-hidden="true">*</span></label>
+                                        <select class="form-select" id="item-category" name="category" required>
+                                            <option value="">Select a category</option>
+                                            <option>Electronics</option>
+                                            <option>Documents &amp; Cards</option>
+                                            <option>Keys</option>
+                                            <option>Clothing &amp; Accessories</option>
+                                            <option>Bags &amp; Backpacks</option>
+                                            <option>Books &amp; Study Materials</option>
+                                            <option>Bottles &amp; Containers</option>
+                                            <option>Jewellery &amp; Watches</option>
+                                            <option>Sports Equipment</option>
+                                            <option>Other</option>
+                                        </select>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label" for="item-location">Building where it was found <span aria-hidden="true">*</span></label>
+                                        <select class="form-select" id="item-location" name="location" required>
+                                            <option value="">Select a building</option>
+                                            <option>U01</option>
+                                            <option>U02</option>
+                                            <option>U03</option>
+                                            <option>U04</option>
+                                            <option>U05</option>
+                                            <option>U06</option>
+                                            <option>U06A</option>
+                                            <option>GEO</option>
+                                            <option>STU</option>
+                                            <option>NRG</option>
+                                            <option>LIB</option>
+                                            <option>SOC</option>
+                                            <option>SCI</option>
+                                            <option>ICT</option>
+                                            <option>ICO</option>
+                                            <option>HOS</option>
+                                            <option>CON</option>
+                                            <option>CYB</option>
+                                            <option>MEK</option>
+                                            <option>TIM</option>
+                                            <option>TEST</option>
+                                        </select>
+                                    </div>
+                                    <div class="mb-4">
+                                        <label class="form-label" for="item-photo">Photo <span class="optional-label">(optional)</span></label>
+                                        <input class="form-control" type="file" id="item-photo" name="photo" accept="image/*">
+                                        <small class="form-text">Choose a photo without visible identifying details.</small>
+                                    </div>
+                                </fieldset>
+
+                                <fieldset class="contact-details-fieldset">
+                                    <legend>Your contact details</legend>
+                                    <p class="demo-form-note">Demo form. Use sample contact details.</p>
+                                    <div class="mb-3">
+                                        <label class="form-label" for="finder-name">Your full name <span aria-hidden="true">*</span></label>
+                                        <input class="form-control" type="text" id="finder-name" name="finderName" autocomplete="name" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label" for="finder-phone">Phone number <span aria-hidden="true">*</span></label>
+                                        <input class="form-control" type="tel" id="finder-phone" name="finderPhone" placeholder="+372 5555 5555" autocomplete="tel" required>
+                                    </div>
+                                </fieldset>
+
+                                <p id="report-error" class="report-error" role="alert" hidden></p>
+                                <button type="submit" class="btn custom-btn report-submit">Submit report</button>
+                                <p class="report-redirect-note">After submitting, you’ll be taken to the drop-off map</p>
+                            </form>
+                        </div>
+
+                        <div class="col-12 col-lg-5 order-2">
+                            <aside class="report-info-card">
+                                <h2>What to include</h2>
+                                <p class="report-example">Headphones · Electronics · U01</p>
+                                <p>Use a simple item name and a photo without visible names, serial numbers, or other identifying details.</p>
+                                <p>Check the map to see where to take the item.</p>
+                                <a class="btn custom-btn" href="pick.html">View drop-off map</a>
+                            </aside>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer section-padding">
+            <div class="container">
+                <div class="row gy-4 site-footer-columns">
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <a class="footer-logo" href="https://taltech.ee/" aria-label="TalTech website">
+                            <img src="images/taltech-logo-round.png" alt="TalTech">
+                        </a>
+                        <p class="footer-brand-name">Campus Lost &amp; Found</p>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <h2 class="site-footer-title">Resources</h2>
+                        <ul class="site-footer-links">
+                            <li class="site-footer-link-item"><a href="index.html" class="site-footer-link">Home</a></li>
+                            <li class="site-footer-link-item"><a href="index.html#recently-found-items" class="site-footer-link">Browse Items</a></li>
+                            <li class="site-footer-link-item"><a href="report.html" class="site-footer-link">Report an Item</a></li>
+                            <li class="site-footer-link-item"><a href="pick.html" class="site-footer-link">Pickup Location</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <h2 class="site-footer-title">TalTech Contacts</h2>
+                        <a class="site-footer-link" href="https://taltech.ee/en/contacts">Official contact page</a>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <h2 class="site-footer-title">About this project</h2>
+                        <p class="footer-project-description">Student project by Gabriel Beț</p>
+                        <ul class="site-footer-links">
+                            <li class="site-footer-link-item"><a class="site-footer-link" href="https://www.linkedin.com/in/gabriel-beț">LinkedIn</a></li>
+                            <li class="site-footer-link-item"><a class="site-footer-link" href="mailto:gabrib@taltech.ee">gabrib@taltech.ee</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p class="footer-credit">Design by <a href="https://templatemo.com/">TemplateMo</a></p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- JAVASCRIPT FILES -->
+        <script src="scripts/bootstrap.bundle.min.js"></script>
+        <script src="scripts/site-navigation.js"></script>
+        <script src="scripts/report-form.js"></script>
+
+    </body>
+</html>
